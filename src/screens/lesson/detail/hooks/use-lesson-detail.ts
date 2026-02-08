@@ -1,6 +1,6 @@
 import { useEffect } from "react";
-import { client } from "../../../../../src/client";
-import { useAuthQuery } from "../../../../../src/lib";
+import { client } from "src/client";
+import { useAuthQuery } from "src/lib";
 
 export function useLessonDetail({guid, id}: {guid?:string, id?: number | string}) {
 

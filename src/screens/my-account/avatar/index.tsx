@@ -1,5 +1,5 @@
 import { StyleSheet, View } from "react-native";
-import { Font, Image, useZeti } from "../../../../src/lib";
+import { Font, Image, useZeti } from "src/lib";
 
 export function UserAvatar({
     user,

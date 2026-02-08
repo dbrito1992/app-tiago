@@ -1,5 +1,5 @@
-import { client, SubscriptionPlanOrderHistoryResponse } from "../../../src/client";
-import { useAuth, useAuthQuery } from "../../../src/lib";
+import { client, SubscriptionPlanOrderHistoryResponse } from "src/client";
+import { useAuth, useAuthQuery } from "src/lib";
 
 export function useSubscriptionHistory() {
   const { user } = useAuth();

@@ -1,12 +1,12 @@
-import React from 'react';
-import { TouchableOpacity, View } from 'react-native';
+import React from "react";
+import { TouchableOpacity, View } from "react-native";
 
-import Ionicons from 'react-native-vector-icons/Ionicons';
+import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font } from '../../../src/lib';
-import { ModalBottomSheet } from '../modal-bottom-sheet';
+import { Font } from "src/lib";
+import { ModalBottomSheet } from "../modal-bottom-sheet";
 
-import * as S from './styles';
+import * as S from "./styles";
 
 interface Module {
   id?: number;
@@ -62,7 +62,7 @@ export function ModuleSelectorModal({
           >
             <Font
               fontSize={16}
-              weight={isSelected ? 'Bold' : 'Regular'}
+              weight={isSelected ? "Bold" : "Regular"}
               color="#fff"
             >
               {module.name || `Módulo ${moduleIndex + 1}`}

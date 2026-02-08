@@ -3,10 +3,10 @@ import { View, StyleSheet, ScrollView } from "react-native";
 
 import { CartItem } from "./cart-item";
 import { EmptyCart } from "./empty-cart";
-import { useCart, Loader } from "../../../src/lib";
+import { useCart, Loader } from "src/lib";
 import { CartSummary } from "./cart-summary";
 import { ClearCart } from "./cart-header/clear-cart";
-import { Layout } from "../../../src/components";
+import { Layout } from "src/components";
 
 export function CartScreen() {
   const { cart, loading } = useCart();

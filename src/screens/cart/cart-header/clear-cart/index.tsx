@@ -1,10 +1,10 @@
-import {toast, useCart} from '../../../../../src/lib';
+import { toast, useCart } from "src/lib";
 
-import {TouchableOpacity} from 'react-native';
-import Ionicons from 'react-native-vector-icons/Ionicons';
+import { TouchableOpacity } from "react-native";
+import Ionicons from "react-native-vector-icons/Ionicons";
 
 export function ClearCart() {
-  const {cart, clearCart} = useCart();
+  const { cart, clearCart } = useCart();
 
   if (!cart.hasItems) {
     return <></>;
@@ -15,13 +15,14 @@ export function ClearCart() {
       style={{
         width: 40,
         height: 40,
-        justifyContent: 'center',
-        alignItems: 'center',
+        justifyContent: "center",
+        alignItems: "center",
       }}
       onPress={async () => {
         await clearCart();
-        toast.success('Carrinho limpo com sucesso!');
-      }}>
+        toast.success("Carrinho limpo com sucesso!");
+      }}
+    >
       <Ionicons name="trash-outline" size={20} color="#888" />
     </TouchableOpacity>
   );

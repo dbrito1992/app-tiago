@@ -9,7 +9,7 @@ import {
 import Ionicons from "react-native-vector-icons/Ionicons";
 
 import { usePaymentResume } from "../../hooks";
-import { Font, useFieldSetter, useWatch, useZeti } from "../../../../../src/lib";
+import { Font, useFieldSetter, useWatch, useZeti } from "src/lib";
 
 export function CouponSection() {
   const [couponCodeLocal, setCouponCodeLocal] = useState("");

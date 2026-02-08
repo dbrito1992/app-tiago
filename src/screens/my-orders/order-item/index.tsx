@@ -2,8 +2,8 @@ import React from "react";
 import { View, StyleSheet, TouchableOpacity, Image } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useZeti, formatter, getOrderStatusConfig } from "../../../../src/lib";
-import { OrderResponse } from "../../../../src/client";
+import { Font, useZeti, formatter, getOrderStatusConfig } from "src/lib";
+import { OrderResponse } from "src/client";
 
 interface OrderItemProps {
   order: OrderResponse;

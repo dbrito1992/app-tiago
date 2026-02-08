@@ -1,7 +1,7 @@
 import { StyleSheet, View } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
-import { Font, formatter, useZeti } from "../../../../../src/lib";
-import { SubscriptionPlanResponse } from "../../../../../src/client";
+import { Font, formatter, useZeti } from "src/lib";
+import { SubscriptionPlanResponse } from "src/client";
 
 type PlanResumeProps = {
   plan: SubscriptionPlanResponse;

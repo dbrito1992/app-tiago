@@ -1,8 +1,8 @@
 import React from "react";
 import { ScrollView } from "react-native";
 
-import { Font } from "../../../../src/lib";
-import { CourseCategoryGroupResponse } from "../../../../src/client";
+import { Font } from "src/lib";
+import { CourseCategoryGroupResponse } from "src/client";
 
 import { CourseCard } from "./course-card";
 

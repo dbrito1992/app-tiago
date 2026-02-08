@@ -2,7 +2,7 @@ import React from "react";
 import { View, StyleSheet, TouchableOpacity } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useRouter, useZeti } from "../../../../src/lib";
+import { Font, useRouter, useZeti } from "src/lib";
 
 export function EmptyOrders() {
   const router = useRouter();

@@ -2,10 +2,10 @@ import React from "react";
 
 import Ionicons from "react-native-vector-icons/Ionicons"
 
-import { FileSystemType, parseJSON } from "../../../../../../src/lib";
+import { FileSystemType, parseJSON } from "src/lib";
 
-import { Banner } from "../../../../../../src/components";
-import { CourseResponse, LessonResponse } from "../../../../../../src/client";
+import { Banner } from "src/components";
+import { CourseResponse, LessonResponse } from "src/client";
 
 interface CourseBannerProps {
   course: CourseResponse;

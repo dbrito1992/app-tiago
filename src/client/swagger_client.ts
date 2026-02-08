@@ -6539,8 +6539,6 @@ export interface CartItemStructureResponse {
   quantity?: number;
   priceInstallment?: number;
   pricePix?: number;
-  priceOffer: number;
-  price: number;
   total?: number;
   genericNode?: GenericNodeResponse;
   discount?: DiscountStructureResponse;

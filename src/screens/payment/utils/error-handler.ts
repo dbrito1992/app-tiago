@@ -2,7 +2,7 @@
  * Utilitários para tratamento de erros de pagamento
  */
 
-import { toast } from "../../../../src/lib";
+import { toast } from "src/lib";
 
 /**
  * Extrai a mensagem de erro da resposta da API

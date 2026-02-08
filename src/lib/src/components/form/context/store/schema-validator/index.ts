@@ -1,5 +1,5 @@
-import * as yup from 'yup';
-import { z } from 'zod';
+import * as yup from "yup";
+import { z } from "zod";
 
 export type Validator = {
   validateAt: (path: string, values: any) => Promise<string | undefined>;
@@ -8,9 +8,9 @@ export type Validator = {
 
 function pathToString(arr: (string | number)[]) {
   return arr
-    .map((p) => (typeof p === 'number' ? `[${p}]` : p))
-    .join('.')
-    .replace(/\.\[/g, '['); // ajusta para test[0].name
+    .map((p) => (typeof p === "number" ? `[${p}]` : p))
+    .join(".")
+    .replace(/\.\[/g, "["); // ajusta para test[0].name
 }
 
 function makeAdapter(schema: any): Validator {
@@ -33,7 +33,7 @@ function makeAdapter(schema: any): Validator {
           const errors: Record<string, string> = {};
           if (err.inner) {
             err.inner.forEach((e: any) => {
-              if (e.path) {errors[e.path] = e.message;}
+              if (e.path) errors[e.path] = e.message;
             });
           }
           return errors;
@@ -47,23 +47,23 @@ function makeAdapter(schema: any): Validator {
     return {
       async validateAt(path, values) {
         const partial = schema.shape?.[path];
-        if (!partial) {return undefined;}
+        if (!partial) return undefined;
         const result = partial.safeParse(values[path]);
         return result.success ? undefined : result.error.errors[0].message;
       },
       async validateAll(values) {
         const result = schema.safeParse(values);
-        if (result.success) {return {};}
+        if (result.success) return {};
         const errors: Record<string, string> = {};
         result.error.errors.forEach((e: { path: (string | number)[]; message: string }) => {
-          if (e.path.length) {errors[pathToString(e.path)] = e.message;}
+          if (e.path.length) errors[pathToString(e.path)] = e.message;
         });
         return errors;
       },
     };
   }
 
-  throw new Error('Schema inválido: deve ser Yup ou Zod');
+  throw new Error("Schema inválido: deve ser Yup ou Zod");
 }
 
 export function createValidator(schema: any): Validator {
@@ -73,7 +73,7 @@ export function createValidator(schema: any): Validator {
   }
 
   // Se for objeto plano (ex.: { name: yup.string(), age: z.number() })
-  if (typeof schema === 'object') {
+  if (typeof schema === "object") {
     const values = Object.values(schema);
 
     // Yup detecta com __isYupSchema__
@@ -87,5 +87,5 @@ export function createValidator(schema: any): Validator {
     }
   }
 
-  throw new Error('Schema inválido: deve ser Yup, Zod ou objeto com campos');
+  throw new Error("Schema inválido: deve ser Yup, Zod ou objeto com campos");
 }

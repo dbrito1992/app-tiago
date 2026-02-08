@@ -2,8 +2,8 @@ import React from "react";
 import { View, StyleSheet, ScrollView, RefreshControl, TouchableOpacity } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, Loader, useAuth, useRouter, useZeti } from "../../../src/lib";
-import { Layout } from "../../../src/components";
+import { Font, Loader, useAuth, useRouter, useZeti } from "src/lib";
+import { Layout } from "src/components";
 
 import { SubscriptionItem } from "./subscription-item";
 import { EmptySubscriptions } from "./empty-subscriptions";

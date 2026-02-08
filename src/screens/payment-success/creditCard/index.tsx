@@ -3,8 +3,8 @@ import { View, StyleSheet, ScrollView, TouchableOpacity, useWindowDimensions } f
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { useRouter, useZeti, Font, Container } from "../../../../src/lib";
-import { CheckoutResponse } from "../../../../src/client";
+import { useRouter, useZeti, Font, Container } from "src/lib";
+import { CheckoutResponse } from "src/client";
 
 type CreditCardSuccessProps = {
   checkoutData?: CheckoutResponse;

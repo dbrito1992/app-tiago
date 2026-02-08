@@ -7,11 +7,11 @@ import {
   useWindowDimensions,
   ActivityIndicator,
 } from "react-native";
-import { Layout } from "../../../src/components";
+import { Layout } from "src/components";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { useRouter, useZeti, Font, Container } from "../../../src/lib";
-import { client } from "../../../src/client";
+import { useRouter, useZeti, Font, Container } from "src/lib";
+import { client } from "src/client";
 
 export function CompleteProfileScreen() {
   const zeti = useZeti();

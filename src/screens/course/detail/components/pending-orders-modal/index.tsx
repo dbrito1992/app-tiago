@@ -1,13 +1,13 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from "react";
 
-import { View, TouchableOpacity, Animated, Easing } from 'react-native';
+import { View, TouchableOpacity, Animated, Easing } from "react-native";
 
-import Ionicons from 'react-native-vector-icons/Ionicons';
+import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useAuth } from '../../../../../../src/lib';
-import { PendingOrdersModal } from './pending-modal';
+import { Font, useAuth } from "src/lib";
+import { PendingOrdersModal } from "./pending-modal";
 
-import { styles } from './styles';
+import { styles } from "./styles";
 
 export function PendingOrdersBanner() {
   const [isPendingModalVisible, setIsPendingModalVisible] = useState(false);

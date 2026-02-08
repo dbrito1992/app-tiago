@@ -2,9 +2,9 @@ import React, { useState } from "react";
 import { View, StyleSheet, TouchableOpacity, ActivityIndicator } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, toast, useAuth, useRouter, useZeti } from "../../../src/lib";
-import { client } from "../../../src/client";
-import { Layout } from "../../../src/components";
+import { Font, toast, useAuth, useRouter, useZeti } from "src/lib";
+import { client } from "src/client";
+import { Layout } from "src/components";
 
 export function CancelSubscriptionScreen() {
     const router = useRouter();

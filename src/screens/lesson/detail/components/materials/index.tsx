@@ -9,8 +9,8 @@ import {
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, parseJSON, useZeti } from "../../../../../../src/lib";
-import { LessonResponse, MetadataRelationResponse } from "../../../../../../src/client";
+import { Font, parseJSON, useZeti } from "src/lib";
+import { LessonResponse, MetadataRelationResponse } from "src/client";
 
 import { styles } from "./styles";
 

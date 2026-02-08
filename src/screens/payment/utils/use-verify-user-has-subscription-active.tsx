@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { toast, useAuth, useRouter } from "../../../../src/lib";
+import { toast, useAuth, useRouter } from "src/lib";
 
 export function useVerifyUserHasSubscriptionActive({
   enabled,

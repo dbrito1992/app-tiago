@@ -3,7 +3,7 @@ import { Pressable } from "react-native";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { useSidebar } from "../../../../../src/context";
+import { useSidebar } from "src/context";
 
 export function MenuButton() {
   const { open } = useSidebar();

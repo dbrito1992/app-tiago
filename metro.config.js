@@ -1,11 +1,35 @@
-const {getDefaultConfig, mergeConfig} = require('@react-native/metro-config');
+const path = require('path');
+const { getDefaultConfig, mergeConfig } = require('@react-native/metro-config');
 
-/**
- * Metro configuration
- * https://reactnative.dev/docs/metro
- *
- * @type {import('@react-native/metro-config').MetroConfig}
- */
-const config = {};
+const projectRoot = __dirname;
+const srcDir = path.resolve(projectRoot, 'src');
 
-module.exports = mergeConfig(getDefaultConfig(__dirname), config);
+const config = {
+  projectRoot,
+  watchFolders: [projectRoot],
+  resolver: {
+    extraNodeModules: new Proxy(
+      {},
+      {
+        get: (target, name) => {
+          if (name === 'src') {
+            return srcDir;
+          }
+          return null;
+        },
+      }
+    ),
+    sourceExts: ['jsx', 'js', 'json', 'ts', 'tsx'],
+  },
+
+  transformer: {
+    getTransformOptions: async () => ({
+      transform: {
+        experimentalImportSupport: false,
+        inlineRequires: true,
+      },
+    }),
+  },
+};
+
+module.exports = mergeConfig(getDefaultConfig(projectRoot), config);

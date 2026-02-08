@@ -36,7 +36,7 @@ export function LoginForm() {
       formRef="login"
       onSubmit={handleSubmit}
       schema={{
-        email: schema?.email() ?? '',
+        email: schema.email(),
         password: schema.required(),
       }}
     >

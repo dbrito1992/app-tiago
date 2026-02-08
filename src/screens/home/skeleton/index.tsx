@@ -1,14 +1,14 @@
-import React, { useEffect } from 'react';
-import { View, StyleSheet, Dimensions } from 'react-native';
+import React, { useEffect } from "react";
+import { View, StyleSheet, Dimensions } from "react-native";
 import Animated, {
   useSharedValue,
   useAnimatedStyle,
   withRepeat,
   withTiming,
   interpolate,
-} from 'react-native-reanimated';
+} from "react-native-reanimated";
 
-const { width: SCREEN_WIDTH } = Dimensions.get('window');
+const { width: SCREEN_WIDTH } = Dimensions.get("window");
 
 // ============================================
 // Skeleton Base Component
@@ -30,7 +30,7 @@ function SkeletonBox({ width, height, borderRadius = 8, style }: SkeletonBoxProp
       -1,
       false
     );
-  });
+  }, []);
 
   const animatedStyle = useAnimatedStyle(() => {
     const opacity = interpolate(
@@ -63,7 +63,7 @@ function BannerSkeleton() {
   return (
     <View style={[styles.bannerContainer, { height: bannerHeight }]}>
       <SkeletonBox width="100%" height={bannerHeight} borderRadius={0} />
-
+      
       {/* Content overlay */}
       <View style={styles.bannerContent}>
         <SkeletonBox width={200} height={28} borderRadius={4} />
@@ -146,36 +146,36 @@ export function HomeSkeleton() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#171717',
+    backgroundColor: "#171717",
   },
   skeletonBox: {
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
+    backgroundColor: "rgba(255, 255, 255, 0.08)",
   },
-
+  
   // Banner
   bannerContainer: {
     width: SCREEN_WIDTH,
-    position: 'relative',
-    backgroundColor: '#1a1a1a',
+    position: "relative",
+    backgroundColor: "#1a1a1a",
   },
   bannerContent: {
-    position: 'absolute',
+    position: "absolute",
     bottom: 40,
     left: 20,
     right: 20,
   },
   bannerButtons: {
-    flexDirection: 'row',
+    flexDirection: "row",
     gap: 10,
     marginTop: 16,
   },
   paginationDots: {
-    position: 'absolute',
+    position: "absolute",
     bottom: 14,
     left: 0,
     right: 0,
-    flexDirection: 'row',
-    justifyContent: 'center',
+    flexDirection: "row",
+    justifyContent: "center",
     gap: 6,
   },
 
@@ -185,18 +185,18 @@ const styles = StyleSheet.create({
     paddingBottom: 8,
   },
   categoryHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
     paddingHorizontal: 16,
     marginBottom: 16,
   },
   categoryTitleWrapper: {
-    flexDirection: 'row',
-    alignItems: 'center',
+    flexDirection: "row",
+    alignItems: "center",
   },
   courseCardsRow: {
-    flexDirection: 'row',
+    flexDirection: "row",
     paddingLeft: 16,
     gap: 16,
   },

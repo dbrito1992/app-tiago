@@ -1,11 +1,11 @@
-import React, { useEffect, useState } from "react";
-import { View, ActivityIndicator } from "react-native";
+import React, { useEffect, useState } from 'react';
+import { View, ActivityIndicator } from 'react-native';
 
-import { WebView } from "react-native-webview";
+import { WebView } from 'react-native-webview';
 
-import { Font, getAuthorizationToken, toBase64, useAuth, useZeti } from "../../../../../../src/lib";
+import { Font, getAuthorizationToken, toBase64, useAuth, useZeti } from 'src/lib';
 
-import { styles } from "./styles";
+import { styles } from './styles';
 
 export interface PandaVideoProps {
   videoId?: string;
@@ -19,7 +19,7 @@ export function PandaVideo({ videoURL, height = 220, params, lastPosition }: Pan
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
   const [token, setToken] = useState<string | null>(null);
-  const [isReady, setIsReady] = useState(false); 
+  const [isReady, setIsReady] = useState(false);
 
   const { theme } = useZeti();
   const primaryColor = theme?.primaryColor;
@@ -63,15 +63,15 @@ export function PandaVideo({ videoURL, height = 220, params, lastPosition }: Pan
     );
   }
 
-  const playerCodieDomain = "https://panda-video-iframe.vercel.app";
-  const tenant = "Axial";
-  const progressFallbackURL = "https://api.axial.com.br/" + "education/lesson/user-lesson";
+  const playerCodieDomain = 'https://panda-video-iframe.vercel.app';
+  const tenant = 'axial' as string | undefined;
+  const progressFallbackURL = 'https://api.axial.com.br/' + 'education/lesson/user-lesson';
   const body = toBase64(params);
   const { user } = useAuth();
   const userId = user?.id;
 
   const uri = `${playerCodieDomain}/?lastPosition=${lastPosition || 0}&videoURL=${videoURL}&userId=${userId}&tenant=${tenant}&token=${token}&progressFallbackURL=${progressFallbackURL}&body=${body}`;
- 
+
   return (
     <View style={[styles.container, { height }]}>
       {isReady ? (

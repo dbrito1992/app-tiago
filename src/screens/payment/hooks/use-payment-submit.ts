@@ -6,8 +6,8 @@ import {
 import { showPaymentError } from "../utils/error-handler";
 import type { PaymentFormData } from "../types/payment.types";
 
-import { toast, useAuth, useCart, useRouter } from "../../../../src/lib";
-import { CheckoutResponse, SubscriptionPlanResponse } from "../../../../src/client";
+import { toast, useAuth, useCart, useRouter } from "src/lib";
+import { CheckoutResponse, SubscriptionPlanResponse } from "src/client";
 
 export type PaymentRouteParams = {
   paymentType?: "cart" | "plan" | "creditCardUpdate";

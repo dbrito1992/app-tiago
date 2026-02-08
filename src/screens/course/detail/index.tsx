@@ -15,13 +15,13 @@ import {
   AddToCartModal,
 } from "./components";
 
-import { FeatureFlag } from "../../../../src/hooks";
-import { Layout, ModuleSelectorModal } from "../../../../src/components";
-import { BadRequestError } from "../../../../src/lib/src/utils/http/errors";
-import { useRouter, useAuth, useCart, Font, toast, useZeti } from "../../../../src/lib";
+import { FeatureFlag } from "src/hooks";
+import { Layout, ModuleSelectorModal } from "src/components";
+import { BadRequestError } from "src/lib/src/utils/http/errors";
+import { useRouter, useAuth, useCart, Font, toast, useZeti } from "src/lib";
 
 import * as S from "./styles";
-import { useLessonDetail } from "../../../../src/screens/lesson";
+import { useLessonDetail } from "src/screens/lesson";
 
 function formatPrice(price?: number): string {
   if (price === undefined || price === null) return "Grátis";

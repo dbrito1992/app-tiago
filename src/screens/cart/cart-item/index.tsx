@@ -1,7 +1,7 @@
 import { ActivityIndicator, TouchableOpacity, View } from "react-native";
 
-import { CartItemStructureResponse } from "../../../../src/client";
-import { Font, formatter, Image, useCart, useZeti } from "../../../../src/lib";
+import { CartItemStructureResponse } from "src/client";
+import { Font, formatter, Image, useCart, useZeti } from "src/lib";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 

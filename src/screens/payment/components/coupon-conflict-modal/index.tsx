@@ -15,7 +15,7 @@ import {
   useBottomSheet,
   BottomSheet,
   useZeti,
-} from "../../../../../src/lib";
+} from "src/lib";
 import { usePaymentResume } from "../../hooks";
 
 export function CouponConflictModal() {

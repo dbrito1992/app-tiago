@@ -1,5 +1,5 @@
 
-import { api } from "../../src/lib";
+import { api } from "src/lib";
 
 import { Swagger } from "./swagger_client";
 import { createClient } from "./create-client-swagger";

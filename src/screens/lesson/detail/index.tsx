@@ -3,9 +3,9 @@ import { View, TouchableOpacity, ActivityIndicator } from "react-native";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useRouter, parseJSON, useZeti } from "../../../../src/lib";
-import { LessonResponse, CourseModuleResponse } from "../../../../src/client";
-import { Layout } from "../../../../src/components";
+import { Font, useRouter, parseJSON, useZeti } from "src/lib";
+import { LessonResponse, CourseModuleResponse } from "src/client";
+import { Layout } from "src/components";
 
 import { useLessonDetail, useModuleDetail } from "./hooks";
 import {

@@ -1,21 +1,21 @@
-import React, { useEffect } from 'react';
-import { View, StyleSheet, TouchableOpacity, Text } from 'react-native';
+import React, { useEffect } from "react";
+import { View, StyleSheet, TouchableOpacity, Text } from "react-native";
 
-import { client } from '../../../src/client';
-import { stringfyJSON, useAuth, useAuthQuery } from '../../../src/lib';
+import { client } from "src/client";
+import { stringfyJSON, useAuth, useAuthQuery } from "src/lib";
 
-import { HomeBanner } from './banner';
-import { HomeSkeleton } from './skeleton';
-import { Layout } from '../../../src/components';
-import { CourseCategory } from './course-category';
+import { HomeBanner } from "./banner";
+import { HomeSkeleton } from "./skeleton";
+import { Layout } from "src/components";
+import { CourseCategory } from "./course-category";
 
 export function HomeScreen() {
   const { data, isFetching } = useAuthQuery({
-    queryKey: ['course_paginated_category'],
+    queryKey: ["course_paginated_category"],
     queryFn: () => {
       return client({
-        url: '/education/course/paginated-category',
-        method: 'get',
+        url: "/education/course/paginated-category",
+        method: "get",
       });
     },
   });
@@ -46,8 +46,8 @@ export function HomeScreen() {
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: '#171717',
+    backgroundColor: "#171717",
     paddingBottom: 40,
-    minHeight: '100%',
+    minHeight: "100%",
   },
 });

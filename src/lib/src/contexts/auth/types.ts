@@ -1,4 +1,4 @@
-import { UserMeDto } from "../../../../../src/client";
+import { UserMeDto } from "src/client";
 
 /**
  * Tipagem do endereço do usuário

@@ -1,4 +1,4 @@
-import { useRouter } from "../../../src/lib";
+import { useRouter } from "src/lib";
 
 export const getScreenConfig = ({
   isCreditCardUpdate,

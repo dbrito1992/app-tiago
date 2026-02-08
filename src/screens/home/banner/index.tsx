@@ -2,9 +2,9 @@ import React from "react";
 
 import Ionicons from "react-native-vector-icons/Ionicons"
 
-import { FileSystemType, parseJSON, useRouter } from "../../../../src/lib";
-import { Banner, BannerButton, BannerItem } from "../../../../src/components";
-import { CourseCategoryGroupResponsePaginatedResponse, CourseResponse } from "../../../../src/client";
+import { FileSystemType, parseJSON, useRouter } from "src/lib";
+import { Banner, BannerButton, BannerItem } from "src/components";
+import { CourseCategoryGroupResponsePaginatedResponse, CourseResponse } from "src/client";
 
 interface BannerProps {
   fit?: boolean;

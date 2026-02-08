@@ -1,26 +1,26 @@
-import React, { useEffect } from "react";
+import React, { useEffect } from 'react';
 import {
   Text,
   View,
   Pressable,
   StyleSheet,
   TouchableOpacity,
-} from "react-native";
+} from 'react-native';
 
 import Animated, {
   withTiming,
   useSharedValue,
   useAnimatedStyle,
-} from "react-native-reanimated";
-import { useRouter, useAuth, toast, useZeti } from "../../../src/lib";
-import Ionicons from "react-native-vector-icons/Ionicons";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+} from 'react-native-reanimated';
+import { useRouter, useAuth, toast, useZeti } from 'src/lib';
+import Ionicons from 'react-native-vector-icons/Ionicons';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { useSidebar } from "../../../src/context";
-import { useFeatureFlag } from "../../../src/hooks";
+import { useSidebar } from 'src/context';
+import { useFeatureFlag } from 'src/hooks';
 
 const SIDEBAR_WIDTH = 280;
-const BACKGROUND_COLOR = "#171717";
+const BACKGROUND_COLOR = '#171717';
 
 export function Sidebar() {
   const router = useRouter();
@@ -34,7 +34,7 @@ export function Sidebar() {
   const opacity = useSharedValue(0);
   const translateX = useSharedValue(-SIDEBAR_WIDTH);
   const paymentIsEnabled = useFeatureFlag({
-    appConfigurations: ["paymentIsEnabled"],
+    appConfigurations: ['paymentIsEnabled'],
   });
 
   const isAuthenticated = !!user;
@@ -52,36 +52,36 @@ export function Sidebar() {
 
   const overlayStyle = useAnimatedStyle(() => ({
     opacity: opacity.value,
-    pointerEvents: isOpen ? "auto" : "none",
+    pointerEvents: isOpen ? 'auto' : 'none',
   }));
 
   const menuItems = [
     {
-      label: "Início",
-      icon: "home-outline",
-      route: "/",
+      label: 'Início',
+      icon: 'home-outline',
+      route: '/',
       enabled: true,
     },
     {
-      label: "Meu Carrinho",
-      icon: "cart-outline",
-      route: "/cart",
+      label: 'Meu Carrinho',
+      icon: 'cart-outline',
+      route: '/cart',
       enabled: paymentIsEnabled,
     },
     ...(isAuthenticated
       ? [
           {
-            label: "Meu Perfil",
-            icon: "person-outline",
-            route: "/my-account",
+            label: 'Meu Perfil',
+            icon: 'person-outline',
+            route: '/my-account',
             enabled: true,
           },
         ]
       : []),
     {
-      label: "Área de Suporte",
-      icon: "headset-outline",
-      route: "/support",
+      label: 'Área de Suporte',
+      icon: 'headset-outline',
+      route: '/support',
       enabled: true,
     },
   ].filter((item) => item.enabled);
@@ -93,21 +93,21 @@ export function Sidebar() {
 
   const handleSignIn = () => {
     close();
-    router.navigate("signIn" as any);
+    router.navigate('signIn' as any);
   };
 
   const handleSignOut = async () => {
     close();
     await signOut();
-    toast.success("Você saiu da sua conta com sucesso!");
-    router.navigate("signIn" as any);
+    toast.success('Você saiu da sua conta com sucesso!');
+    router.navigate('signIn' as any);
   };
 
   return (
     <>
       <Animated.View
         style={[styles.overlay, overlayStyle]}
-        pointerEvents={isOpen ? "auto" : "none"}
+        pointerEvents={isOpen ? 'auto' : 'none'}
       >
         <Pressable style={StyleSheet.absoluteFill} onPress={close} />
       </Animated.View>
@@ -162,34 +162,34 @@ export function Sidebar() {
 const styles = StyleSheet.create({
   overlay: {
     ...StyleSheet.absoluteFillObject,
-    backgroundColor: "rgba(0, 0, 0, 0.5)",
+    backgroundColor: 'rgba(0, 0, 0, 0.5)',
     zIndex: 999,
   },
   sidebar: {
-    position: "absolute",
+    position: 'absolute',
     top: 0,
     left: 0,
     width: SIDEBAR_WIDTH,
-    height: "100%",
+    height: '100%',
     backgroundColor: BACKGROUND_COLOR,
     zIndex: 1000,
-    shadowColor: "#000",
+    shadowColor: '#000',
     shadowOffset: { width: 2, height: 0 },
     shadowOpacity: 0.25,
     shadowRadius: 10,
     elevation: 10,
   },
   header: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
     padding: 20,
     borderBottomWidth: 1,
-    borderBottomColor: "#333",
+    borderBottomColor: '#333',
   },
   headerTitle: {
     fontSize: 24,
-    fontWeight: "bold",
+    fontWeight: 'bold',
   },
   closeButton: {
     padding: 4,
@@ -199,8 +199,8 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   menuItem: {
-    flexDirection: "row",
-    alignItems: "center",
+    flexDirection: 'row',
+    alignItems: 'center',
     padding: 16,
     paddingLeft: 20,
     gap: 16,
@@ -210,18 +210,18 @@ const styles = StyleSheet.create({
   },
   footer: {
     borderTopWidth: 1,
-    borderTopColor: "#333",
+    borderTopColor: '#333',
     paddingBottom: 20,
   },
   authButton: {
-    flexDirection: "row",
-    alignItems: "center",
+    flexDirection: 'row',
+    alignItems: 'center',
     padding: 16,
     paddingLeft: 20,
     gap: 16,
   },
   authButtonText: {
     fontSize: 16,
-    fontWeight: "600",
+    fontWeight: '600',
   },
 });

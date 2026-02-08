@@ -3,7 +3,7 @@ import { View, StyleSheet, TouchableOpacity } from "react-native";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useZeti, useWatch, useFieldSetter } from "../../../../../src/lib";
+import { Font, useZeti, useWatch, useFieldSetter } from "src/lib";
 import { usePaymentResume } from "../../hooks";
 
 type SelectPaymentTypeProps = {

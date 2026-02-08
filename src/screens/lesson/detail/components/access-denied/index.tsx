@@ -3,7 +3,7 @@ import { View, TouchableOpacity } from "react-native";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useZeti } from "../../../../../../src/lib";
+import { Font, useZeti } from "src/lib";
 
 import { styles } from "./styles";
 

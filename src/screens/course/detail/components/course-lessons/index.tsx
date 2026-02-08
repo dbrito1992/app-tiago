@@ -1,8 +1,8 @@
 import React from "react";
 
-import { Font } from "../../../../../../src/lib";
-import { LessonResponse } from "../../../../../../src/client";
-import { LessonCard } from "../../../../../../src/components";
+import { Font } from "src/lib";
+import { LessonResponse } from "src/client";
+import { LessonCard } from "src/components";
 
 import * as S from "./styles";
 

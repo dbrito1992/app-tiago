@@ -3,13 +3,13 @@
  * Centraliza toda a lógica de checkout e formatação de dados
  */
 
-import { CheckoutResponseResultDto, client } from "../../../../src/client";
+import { CheckoutResponseResultDto, client } from "src/client";
 import type { 
   CreditCardCheckoutData, 
   CheckoutPayload, 
   CheckoutResponse 
 } from "../types/payment.types";
-import { createToast } from "../../../../src/lib";
+import { createToast } from "src/lib";
 
 /**
  * Remove todos os caracteres não numéricos de uma string

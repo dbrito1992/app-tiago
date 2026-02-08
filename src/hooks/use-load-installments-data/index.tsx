@@ -1,5 +1,5 @@
-import { client } from "../../../src/client";
-import { useCart, useAuthQuery } from "../../../src/lib";
+import { client } from "src/client";
+import { useCart, useAuthQuery } from "src/lib";
 
 export function useInstallmentsFeeSummary({ installmentCount, paymentMethod }: { installmentCount: 1 | 2 | 3 | 4 | 5 | 6, paymentMethod?: string }) {
     const { cartGuid } = useCart()

@@ -8,9 +8,9 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font } from "../../../src/lib/src/components/font";
-import { useNetwork } from "../../../src/context";
-import { useZeti } from "../../../src/lib";
+import { Font } from "src/lib/src/components/font";
+import { useNetwork } from "src/context";
+import { useZeti } from "src/lib";
 
 export function OfflineScreen() {
   const insets = useSafeAreaInsets();

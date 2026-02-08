@@ -2,8 +2,8 @@ import React from "react";
 import { View, StyleSheet } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, formatter, useZeti, getSubscriptionStatusConfig } from "../../../../src/lib";
-import { SubscriptionPlanOrderHistoryResponse } from "../../../../src/client";
+import { Font, formatter, useZeti, getSubscriptionStatusConfig } from "src/lib";
+import { SubscriptionPlanOrderHistoryResponse } from "src/client";
 
 type SubscriptionItemProps = {
   subscription: SubscriptionPlanOrderHistoryResponse;

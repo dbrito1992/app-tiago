@@ -1,7 +1,7 @@
 import { StyleSheet, TouchableOpacity, View } from "react-native";
 
 import Icon from "react-native-vector-icons/Ionicons";
-import { Font, Input, InputCep, InputMask, useFieldSetter, useWatch, useZeti } from "../../../../../src/lib";
+import { Font, Input, InputCep, InputMask, useFieldSetter, useWatch, useZeti } from "src/lib";
 
 export function userInformations() {
     const cardHolderType = useWatch("cardHolderType");

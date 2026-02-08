@@ -2,8 +2,8 @@ import { StyleSheet, View } from "react-native";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { CreditCard } from "../../../../../src/components/credit-card";
-import { Font, useWatch, useZeti } from "../../../../../src/lib";
+import { CreditCard } from "src/components/credit-card";
+import { Font, useWatch, useZeti } from "src/lib";
 
 export function PaymentMethods() {
     const paymentMethod = useWatch("paymentMethod");

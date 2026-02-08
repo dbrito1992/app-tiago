@@ -1,19 +1,19 @@
-import React, { useRef } from 'react';
+import React, { useRef } from "react";
 
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 
-import { ToastProvider } from '../components/toast';
+import { ToastProvider } from "../components/toast";
 
-import { NavigationContainer, NavigationContainerRef } from '@react-navigation/native';
-import { SafeAreaProvider } from 'react-native-safe-area-context';
-import { StackNavigatorZeti, StackNavigatorZetiProps } from './stack-navigator';
+import { NavigationContainer, NavigationContainerRef } from "@react-navigation/native";
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import { StackNavigatorZeti, StackNavigatorZetiProps } from "./stack-navigator";
 
-import { AtenaProvider } from './atena';
-import { AuthProvider, AuthProviderProps } from './auth';
-import { CartProvider } from './cart';
-import { ZetiProvider, ZetiContextProps, DefaultTheme } from './zetti-provider';
-import { PortalProvider } from '@gorhom/portal';
-import { NetworkProvider } from '../../../../src/context/network';
+import { AtenaProvider } from "./atena";
+import { AuthProvider, AuthProviderProps } from "./auth";
+import { CartProvider } from "./cart";
+import { ZetiProvider, ZetiContextProps, DefaultTheme } from "./zetti-provider";
+import { PortalProvider } from "@gorhom/portal";
+import { NetworkProvider } from "src/context/network";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -26,7 +26,7 @@ export function RootProviders<Theme extends DefaultTheme>({
   stacks,
   configurations,
 }: {
-  auth: Omit<AuthProviderProps, 'children'>;
+  auth: Omit<AuthProviderProps, "children">;
   stacks: StackNavigatorZetiProps;
   configurations?: ZetiContextProps<Theme>;
 }) {

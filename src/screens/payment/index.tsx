@@ -3,9 +3,9 @@ import { View, StyleSheet } from "react-native";
 
 import Icon from "react-native-vector-icons/Ionicons";
 
-import { Font, Form, Button, Container, useFormByRef, Loader, useZeti } from "../../../src/lib";
+import { Font, Form, Button, Container, useFormByRef, Loader, useZeti } from "src/lib";
 
-import { Layout } from "../../../src/components";
+import { Layout } from "src/components";
 
 import { usePaymentResume, usePaymentSubmit } from "./hooks";
 import { getScreenConfig } from "./screen-config";

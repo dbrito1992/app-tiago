@@ -21,11 +21,11 @@ import {
   Container,
   useRouter,
   useZeti,
-} from '../../../src/lib';
-import { client } from '../../../src/client';
+} from 'src/lib';
+import { client } from 'src/client';
 
 const forgotPasswordSchema = yup.object({
-  email: schema.email(),
+  email: schema?.email(),
 });
 
 export function ForgotPasswordScreen() {

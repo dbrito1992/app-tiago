@@ -10,8 +10,8 @@ import {
 } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { useRouter, useZeti, Font, Container, toast } from "../../../../src/lib";
-import { CheckoutResponse } from "../../../../src/client";
+import { useRouter, useZeti, Font, Container, toast } from "src/lib";
+import { CheckoutResponse } from "src/client";
 
 type PixSuccessProps = {
   qrCodeImage?: string;

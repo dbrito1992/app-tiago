@@ -5,7 +5,7 @@ import { Logo } from "../../logo";
 import { MenuButton } from "./menu";
 import { CartHeaderAction } from "./cart-header-action";
 
-import { Font, useRouter } from "../../../../src/lib";
+import { Font, useRouter } from "src/lib";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
 import { styles } from "./styles";

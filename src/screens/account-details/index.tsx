@@ -12,8 +12,8 @@ import {
   useZeti,
   useRouter,
   formatter,
-} from "../../../src/lib";
-import { client } from "../../../src/client";
+} from "src/lib";
+import { client } from "src/client";
 
 import { accountSchema } from "./schema";
 import { FormContent } from "./form-content";

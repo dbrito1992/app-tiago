@@ -16,7 +16,7 @@ import {
     useZeti,
     useWatch,
     useFieldSetter,
-} from "../../../../../src/lib";
+} from "src/lib";
 
 interface PayerInfoProps {
     onPayerTypeChange?: (payerType: "self" | "other") => void;

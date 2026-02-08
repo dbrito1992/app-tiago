@@ -3,7 +3,7 @@ import { View, TouchableOpacity } from "react-native";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { useRouter, useZeti, Font } from "../../../../src/lib";
+import { useRouter, useZeti, Font } from "src/lib";
 
 export function EmptyCart() {
   const zeti = useZeti();

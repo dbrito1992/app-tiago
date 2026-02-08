@@ -12,8 +12,8 @@ import {
   formatter,
   useRouter,
   getOrderStatusConfig,
-} from "../../../../../../../src/lib";
-import { ModalBottomSheet } from "../../../../../../../src/components";
+} from "src/lib";
+import { ModalBottomSheet } from "src/components";
 
 import { StyleSheet } from "react-native";
 

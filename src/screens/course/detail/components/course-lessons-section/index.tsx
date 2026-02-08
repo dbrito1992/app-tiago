@@ -1,8 +1,8 @@
 import React from "react";
 
-import { Font } from "../../../../../../src/lib";
+import { Font } from "src/lib";
 
-import { CourseModuleResponse, LessonResponse } from "../../../../../../src/client";
+import { CourseModuleResponse, LessonResponse } from "src/client";
 
 import { CourseLessons } from "../course-lessons";
 import { ModuleSelector } from "../module-selector";

@@ -1,8 +1,8 @@
 import React from "react";
 import { View, StyleSheet, ScrollView, RefreshControl } from "react-native";
 
-import { Loader, useZeti } from "../../../src/lib";
-import { Layout } from "../../../src/components";
+import { Loader, useZeti } from "src/lib";
+import { Layout } from "src/components";
 
 import { OrderItem } from "./order-item";
 import { EmptyOrders } from "./empty-orders";

@@ -12,8 +12,8 @@ import Ionicons from "react-native-vector-icons/Ionicons";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { PlanCard } from "./plan-card";
-import { client, SubscriptionPlanResponse } from "../../../src/client";
-import { useRouter, useZeti, Font, useAuth, useAuthQuery } from "../../../src/lib";
+import { client, SubscriptionPlanResponse } from "src/client";
+import { useRouter, useZeti, Font, useAuth, useAuthQuery } from "src/lib";
 
 export function SubscriptionPlansScreen() {
   const zeti = useZeti();

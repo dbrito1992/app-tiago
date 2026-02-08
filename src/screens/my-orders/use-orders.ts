@@ -1,5 +1,5 @@
-import { client, OrderResponse } from "../../../src/client";
-import { useAuthQuery } from "../../../src/lib";
+import { client, OrderResponse } from "src/client";
+import { useAuthQuery } from "src/lib";
 
 export function useMyOrders() {
   const { data, isFetching, refetch, isRefetching } = useAuthQuery({

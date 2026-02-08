@@ -9,7 +9,7 @@ import type {
   AddToCartParams,
   RemoveFromCartParams,
 } from "./types";
-import { client } from "../../../../../src/client";
+import { client } from "src/client";
 import { useLoadCart } from "./use-load-cart";
 
 const CartContext = createContext<CartContextProps>({

@@ -1,6 +1,6 @@
 import React from "react";
 
-import { Image, useZeti } from "../../../src/lib";
+import { Image, useZeti } from "src/lib";
 
 export function Logo() {
   const zeti = useZeti();

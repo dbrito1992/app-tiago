@@ -1,5 +1,5 @@
 import { TouchableOpacity } from "react-native";
-import { Font, useAuth, useRouter, useZeti } from "../../../../../src/lib";
+import { Font, useAuth, useRouter, useZeti } from "src/lib";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 

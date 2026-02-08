@@ -1,6 +1,6 @@
 import React from "react";
 import { useRoute } from "@react-navigation/native";
-import { CheckoutResponse } from "../../../src/client";
+import { CheckoutResponse } from "src/client";
 import { PixSuccess } from "./pix";
 import { CreditCardSuccess } from "./creditCard";
 

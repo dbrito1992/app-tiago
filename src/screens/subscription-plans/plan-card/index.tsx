@@ -3,8 +3,8 @@ import { View, TouchableOpacity, StyleSheet } from "react-native";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font } from "../../../../src/lib";
-import { SubscriptionPlanResponse } from "../../../../src/client";
+import { Font } from "src/lib";
+import { SubscriptionPlanResponse } from "src/client";
 
 type PlanDescription = {
   include?: string;

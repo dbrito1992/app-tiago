@@ -8,9 +8,9 @@ import {
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useAuthQuery, useZeti } from "../../../../../../src/lib";
-import { client, LessonResponse, CourseModuleResponse } from "../../../../../../src/client";
-import { ModuleSelectorModal } from "../../../../../../src/components";
+import { Font, useAuthQuery, useZeti } from "src/lib";
+import { client, LessonResponse, CourseModuleResponse } from "src/client";
+import { ModuleSelectorModal } from "src/components";
 
 import { styles } from "./styles";
 

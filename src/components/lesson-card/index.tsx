@@ -1,9 +1,9 @@
 import React from "react";
 import { Image, TouchableOpacity, View } from "react-native";
 
-import { FileSystemType, Font, parseJSON } from "../../../src/lib";
+import { FileSystemType, Font, parseJSON } from "src/lib";
 
-import type { LessonResponse } from "../../../src/client";
+import type { LessonResponse } from "src/client";
 
 import * as S from "./styles";
 

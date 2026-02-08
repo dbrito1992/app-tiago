@@ -1,12 +1,12 @@
-import React, { useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import React, { useState } from "react";
+import { StyleSheet, View } from "react-native";
 
-import { schema } from '../../../../utils';
-import { useAuth } from '../../../../contexts/auth/context';
-import { useZeti } from '../../../../contexts/zetti-provider';
-import { useRouter } from '../../../../contexts/router';
-import { Button, Input, Form } from '../../../../components';
-import type { SignUpFieldConfig } from '../../../../contexts/auth/types';
+import { schema } from "../../../../utils";
+import { useAuth } from "../../../../contexts/auth/context";
+import { useZeti } from "../../../../contexts/zetti-provider";
+import { useRouter } from "../../../../contexts/router";
+import { Button, Input, Form } from "../../../../components";
+import type { SignUpFieldConfig } from "../../../../contexts/auth/types";
 
 type SignUpFormData = {
   name?: string;
@@ -18,14 +18,14 @@ type SignUpFormData = {
 function getFieldConfig(
   field: boolean | SignUpFieldConfig | undefined
 ): SignUpFieldConfig | null {
-  if (!field) {return null;}
-  if (typeof field === 'boolean') {return { enabled: field };}
+  if (!field) return null;
+  if (typeof field === "boolean") return { enabled: field };
   return field;
 }
 
 function isFieldEnabled(field: boolean | SignUpFieldConfig | undefined): boolean {
-  if (!field) {return false;}
-  if (typeof field === 'boolean') {return field;}
+  if (!field) return false;
+  if (typeof field === "boolean") return field;
   return field.enabled !== false;
 }
 
@@ -60,7 +60,7 @@ export function SignUpForm() {
 
   function handleBackToSignIn() {
     // Keep callback when going back to signIn
-    router.navigate('signIn');
+    router.navigate("signIn");
   }
 
   const inputStyles = {
@@ -85,12 +85,12 @@ export function SignUpForm() {
     validationSchema.name = schema.required();
   }
   if (isFieldEnabled(fields.email)) {
-    validationSchema.email = schema.email() ?? '';
+    validationSchema.email = schema.email();
   }
   if (isFieldEnabled(fields.password)) {
     validationSchema.password = schema.password();
     validationSchema.confirmPassword = schema.confirmPassword({
-      refField: 'password',
+      refField: "password",
     });
   }
 
@@ -101,22 +101,22 @@ export function SignUpForm() {
           {isFieldEnabled(fields.name) && (
             <Input
               name="name"
-              label={nameConfig?.label || 'Nome'}
-              placeholder={nameConfig?.placeholder || 'Digite seu nome aqui'}
+              label={nameConfig?.label || "Nome"}
+              placeholder={nameConfig?.placeholder || "Digite seu nome aqui"}
               styles={inputStyles}
-              keyboardType={nameConfig?.keyboardType || 'default'}
-              autoCapitalize={nameConfig?.autoCapitalize || 'words'}
+              keyboardType={nameConfig?.keyboardType || "default"}
+              autoCapitalize={nameConfig?.autoCapitalize || "words"}
             />
           )}
 
           {isFieldEnabled(fields.email) && (
             <Input
               name="email"
-              label={emailConfig?.label || 'Email'}
-              placeholder={emailConfig?.placeholder || 'Digite seu email aqui'}
+              label={emailConfig?.label || "Email"}
+              placeholder={emailConfig?.placeholder || "Digite seu email aqui"}
               styles={inputStyles}
-              keyboardType={emailConfig?.keyboardType || 'email-address'}
-              autoCapitalize={emailConfig?.autoCapitalize || 'none'}
+              keyboardType={emailConfig?.keyboardType || "email-address"}
+              autoCapitalize={emailConfig?.autoCapitalize || "none"}
             />
           )}
 
@@ -125,8 +125,8 @@ export function SignUpForm() {
               <Input
                 name="password"
                 type="password"
-                label={passwordConfig?.label || 'Senha'}
-                placeholder={passwordConfig?.placeholder || 'Digite sua senha aqui'}
+                label={passwordConfig?.label || "Senha"}
+                placeholder={passwordConfig?.placeholder || "Digite sua senha aqui"}
                 styles={inputStyles}
                 secureTextEntry
               />
@@ -148,13 +148,13 @@ export function SignUpForm() {
             type="submit"
             styles={buttonStyles}
           >
-            {isLoading ? 'Criando conta...' : 'Criar conta'}
+            {isLoading ? "Criando conta..." : "Criar conta"}
           </Button>
 
           <Button
             type="button"
             variantName="secondary"
-            font={{ color: '#FFFFFF' }}
+            font={{ color: "#FFFFFF" }}
             onPress={handleBackToSignIn}
           >
             Já tenho uma conta
@@ -167,7 +167,7 @@ export function SignUpForm() {
 
 const styles = StyleSheet.create({
   formContainer: {
-    width: '100%',
+    width: "100%",
   },
   inputsContainer: {
     marginBottom: 24,

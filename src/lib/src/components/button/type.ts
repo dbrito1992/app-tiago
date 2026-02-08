@@ -1,4 +1,4 @@
-import { FontProps, StyleLibrary } from "../../index";
+import { FontProps, Router, StyleLibrary } from "../../index";
 
 export type ButtonProps = {
   font?: Omit<FontProps, "children" | "styles">;
@@ -7,5 +7,5 @@ export type ButtonProps = {
   children?: React.ReactNode;
   type?: "button" | "submit";
   icon?: React.ReactNode;
-  onPress?: (params: { router: any }) => void;
+  onPress?: (params: { router: Router }) => void;
 };

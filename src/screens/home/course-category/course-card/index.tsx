@@ -1,9 +1,9 @@
 import React from "react";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { parseJSON, Font, useRouter, FileSystemType } from "../../../../../src/lib";
+import { parseJSON, Font, useRouter, FileSystemType } from "src/lib";
 
-import { CourseResponse } from "../../../../../src/client";
+import { CourseResponse } from "src/client";
 
 import * as S from "./styles";
 

@@ -1,6 +1,6 @@
 import Animated, { FadeIn } from "react-native-reanimated";
 
-import { Button, Font, useZeti } from "../../../../src/lib";
+import { Button, Font, useZeti } from "src/lib";
 
 
 import {Dimensions, StyleSheet, View } from "react-native";

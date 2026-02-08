@@ -8,7 +8,7 @@ import {
   getCardBrandConfig, 
   useWatch,
   useZeti,
-} from "../../../src/lib";
+} from "src/lib";
 
 export function CreditCard() {
   const { theme } = useZeti();

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-import { client } from "../../../../../../src/client";
+import { client } from "src/client";
 import { Cart, useAuth } from "../..";
 import { useAuthQuery } from "../../../hooks/use-auth-query";
 

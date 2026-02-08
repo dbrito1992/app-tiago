@@ -1,9 +1,9 @@
 import React from "react";
 import { TouchableOpacity, View, StyleSheet } from "react-native";
 
-import { useRouter, useCart, useZeti, Font } from "../../../../../src/lib";
+import { useRouter, useCart, useZeti, Font } from "src/lib";
 import Ionicons from "react-native-vector-icons/Ionicons";
-import { FeatureFlag } from "../../../../../src/hooks";
+import { FeatureFlag } from "src/hooks";
 
 export function CartHeaderAction() {
   const router = useRouter();

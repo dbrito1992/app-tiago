@@ -8,7 +8,7 @@ import {
 import Ionicons from "react-native-vector-icons/Ionicons";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { useRouter, useAuth, useZeti, Font } from "../../../src/lib";
+import { useRouter, useAuth, useZeti, Font } from "src/lib";
 
 import { UserAvatar } from "./avatar";
 import { menuItems } from "./menu-itemts";

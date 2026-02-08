@@ -1,7 +1,7 @@
 import React from "react";
-import { Font } from "../../../../../../src/lib";
+import { Font } from "src/lib";
 
-import { CourseResponse } from "../../../../../../src/client";
+import { CourseResponse } from "src/client";
 
 import * as S from "./styles";
 

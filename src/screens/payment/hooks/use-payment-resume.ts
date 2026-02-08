@@ -1,7 +1,7 @@
 import { useMemo, useState, useCallback, useEffect, useRef } from "react";
 
-import { client, PaymentConfigInfoResponse } from "../../../../src/client";
-import { useCart, useFormByRef, useRouter, useAuthQuery } from "../../../../src/lib";
+import { client, PaymentConfigInfoResponse } from "src/client";
+import { useCart, useFormByRef, useRouter, useAuthQuery } from "src/lib";
 
 import type { PaymentRouteParams } from "./use-payment-submit";
 

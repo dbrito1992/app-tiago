@@ -10,7 +10,7 @@ import {
   Container,
   useRouter,
   useZeti,
-} from "../../../src/lib";
+} from "src/lib";
 
 export function ForgotPasswordSuccessScreen() {
   const insets = useSafeAreaInsets();

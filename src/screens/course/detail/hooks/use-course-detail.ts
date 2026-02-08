@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
-import { client } from "../../../../../src/client";
-import { useAuthQuery } from "../../../../../src/lib";
+import { client } from "src/client";
+import { useAuthQuery } from "src/lib";
 
 export function useCourseDetail(guid?: string) {
   const [selectedModuleId, setSelectedModuleId] = useState<number | undefined>(undefined);

@@ -1,7 +1,7 @@
 import React from "react";
 import { ScrollView, TouchableOpacity, View } from "react-native";
 
-import { Font, useZeti } from "../../../../../../src/lib";
+import { Font, useZeti } from "src/lib";
 
 import { styles } from "./styles";
 

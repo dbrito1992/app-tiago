@@ -2,7 +2,7 @@ import { useEffect, useMemo } from "react";
 import { StyleSheet, View } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, Select, useCart, useFieldSetter, useWatch, useZeti } from "../../../../../src/lib";
+import { Font, Select, useCart, useFieldSetter, useWatch, useZeti } from "src/lib";
 import { usePaymentResume } from "../../hooks";
 
 export function PaymentResume({isFree}: {isFree?: boolean}) {

@@ -3,8 +3,8 @@ import { View, ScrollView } from "react-native";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useZeti } from "../../../../../../src/lib";
-import { LessonResponse } from "../../../../../../src/client";
+import { Font, useZeti } from "src/lib";
+import { LessonResponse } from "src/client";
 
 import { styles } from "./styles";
 

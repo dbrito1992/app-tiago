@@ -7,8 +7,8 @@ import { Sidebar } from "../sidebar";
 import { OfflineScreen } from "../offline-screen";
 
 import { Header } from "./header";
-import { SidebarProvider, RefreshProvider, useRefresh, useNetwork } from "../../.../../../src/context";
-import { useZeti } from "../../.../../../src/lib";
+import { SidebarProvider, RefreshProvider, useRefresh, useNetwork } from "src/context";
+import { useZeti } from "src/lib";
 
 export type LayoutProps = {
   back?: boolean | string;

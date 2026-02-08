@@ -1,4 +1,4 @@
-import { api } from "../../src/lib";
+import { api } from "src/lib";
 
 export type DeepPartial<T> = {
   [P in keyof T]?: T[P] extends object

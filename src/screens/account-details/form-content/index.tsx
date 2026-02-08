@@ -8,7 +8,7 @@ import {
   Select,
   useAuth,
   useZeti,
-} from "../../../../src/lib";
+} from "src/lib";
 
 import Ionicons from "react-native-vector-icons/Ionicons";
 

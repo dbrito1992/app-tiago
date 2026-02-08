@@ -1,6 +1,6 @@
 import { ReactNode, useMemo } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { client } from "../../../src/client";
+import { client } from "src/client";
 
 export function useAppConfigurations() {
     

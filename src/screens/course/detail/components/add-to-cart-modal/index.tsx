@@ -2,8 +2,8 @@ import React from "react";
 import { View, TouchableOpacity } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
-import { Font, useZeti, formatter } from "../../../../../../src/lib";
-import { ModalBottomSheet } from "../../../../../../src/components";
+import { Font, useZeti, formatter } from "src/lib";
+import { ModalBottomSheet } from "src/components";
 
 import { styles } from "./styles";
 

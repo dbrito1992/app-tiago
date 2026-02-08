@@ -7,9 +7,9 @@ import {
   DrawerContentScrollView,
 } from "@react-navigation/drawer";
 
-import { useRouter } from "../../../src/lib";
+import { useRouter } from "src/lib";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { useFeatureFlag } from "../../../src/hooks";
+import { useFeatureFlag } from "src/hooks";
 
 export function CustomDrawerContent(props: DrawerContentComponentProps) {
   const router = useRouter();
